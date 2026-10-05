@@ -1,0 +1,18 @@
+# BitPatch Technical Documentation
+
+Welcome to the official Wiki for the IGI-2 BitPatch project. This repository contains the technical documentation, reverse-engineering notes, and server administration guides for restoring the *Project I.G.I. 2: Covert Strike* multiplayer network.
+
+## 📚 Navigation
+
+### 🛠️ Server Administration
+*   **[Dedicated Server Setup](Dedicated-Server-Setup)**: Step-by-step guide to hosting a server via the OpenSpy master network.
+*   **[Port Forwarding & Networking](Port-Forwarding)**: Firewall configurations and required UDP/TCP port ranges.
+*   **[Server Commands & RCON](Server-Commands)**: Complete list of console commands and remote administration tools.
+
+### 💻 Technical & Developer Notes
+*   **[OpenSpy Integration](OpenSpy-Architecture)**: How the client reroutes GameSpy/Qtracker traffic to OpenSpy.
+*   **[Anti-Cheat & Memory Patching](Memory-Patching)**: Technical breakdown of how BitPatch hooks x86 memory to prevent trainers, thermal hacks, and buffer overflows.
+*   **[Modding & Asset Extraction](Modding-Guide)**: Documentation on QVM files, map logic, and custom game modes.
+
+---
+*For general player support, please visit the [Bitmasters Network Website](https://reviveigi2.com) or join our [Discord](https://discord.gg/dvwcbGVeyV).*
