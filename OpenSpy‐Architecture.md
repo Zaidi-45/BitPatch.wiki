@@ -6,7 +6,7 @@ This document outlines the network redirection architecture used by **BitPatch**
 
 ## 1. The Legacy Master Server Problem
 
-When *I.G.I.-2: Covert Strike* (v1.3) was released by Innerloop Studios in 2003, multiplayer matchmaking relied on hardcoded DNS endpoints embedded directly inside the compiled `igi2.exe` and `igi2-dedicated.exe` binaries:
+When *I.G.I.-2: Covert Strike* was released by Innerloop Studios in 2003, multiplayer matchmaking relied on hardcoded DNS endpoints embedded directly inside the compiled `igi2.exe` and `igi2-dedicated.exe` binaries:
 * **Primary Master Server:** `master.gamespy.com`
 * **Fallback Query Trackers:** `master.udpsoft.com` and `master2.udpsoft.com`
 
@@ -16,7 +16,7 @@ Following the permanent decommissioning of GameSpy's backend servers in 2014, bo
 
 ## 2. Two-Stage DLL Proxy & Chain-Loader Architecture
 
-Rather than modifying retail or GOG executables on disk—which breaks file signatures and causes version fragmentation—BitPatch implements a transparent, in-memory **Two-Stage Chain-Loader** utilizing Windows dynamic link library proxying:
+Rather than modifying GOG executables on disk—which breaks file signatures and causes version fragmentation—BitPatch implements a transparent, in-memory **Two-Stage Chain-Loader** utilizing Windows dynamic link library proxying:
 
 1. **Stage 1 (`wsock32.dll` — Network Interceptor & Cryptographic Loader):**
    Loaded automatically by the Windows PE loader at process initialization. Before initializing the network stack, Stage 1 performs a cryptographic SHA-256 integrity audit of the core engine module (`BitPatch.dll`). If the binary signature is missing or altered, the process terminates immediately prior to engine entry.
