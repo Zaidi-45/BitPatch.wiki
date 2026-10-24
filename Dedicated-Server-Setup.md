@@ -17,7 +17,7 @@ Dedicated servers provide a standalone, persistent host environment that runs in
    * [Download IGI-2 Dedicated Server via Nexus Mods](https://www.nexusmods.com/igi2covertstrike/mods/2?tab=files&file_id=20)
 4. **Extract Files:** Extract the archive and copy the batch files directly into the same root folder containing `igi2.exe`.
 5. **Run the Server:** Double-click the dedicated server batch file. A black command prompt console will launch, confirming that the server process is running.
-6. **Verify Server Uplink:** Confirm your server is visible on the [Bitmasters Live Monitor](https://reviveigi2.com/) or verify your listing on [OpenSpy Server List](https://www.openspy.net/server-list/projectigi2r). Players can connect in-game via `Multiplayer > Internet` or Direct IP.
+6. **Verify Server Uplink:** Confirm your server is visible on the on [OpenSpy Server List](https://www.openspy.net/server-list/projectigi2r). Players can connect in-game via `Multiplayer > Internet` or Direct IP.
 
 ---
 
