@@ -1,23 +1,23 @@
 # IGI-2 Server Setup & Configuration Guide
 
-Complete technical guide for configuring and hosting Dedicated and Non-Dedicated servers for *I.G.I.-2: Covert Strike* on the **OpenSpy** master network using **BitPatch**[cite: 23].
+Complete technical guide for configuring and hosting Dedicated and Non-Dedicated servers for *I.G.I.-2: Covert Strike* on the **OpenSpy** master network using **BitPatch**.
 
 > [!IMPORTANT]
-> **Port Forwarding Required:** Before starting any server, you must open UDP ports `26001` through `26015` on your network so external players can connect[cite: 21]. Follow the [Server Port Forwarding Guide](https://reviveigi2.com/server-help) for step-by-step router instructions.
+> **Port Forwarding Required:** Before starting any server, you must open UDP ports `26001` through `26015` on your network so external players can connect. Follow the [Server Port Forwarding Guide](https://reviveigi2.com/server-help) for step-by-step router instructions.
 
 ---
 
 ## 1. Hosting a Dedicated Server (Recommended)
 
-Dedicated servers provide a standalone, persistent host environment that runs independently of player clients and broadcasts natively to OpenSpy[cite: 23].
+Dedicated servers provide a standalone, persistent host environment that runs independently of player clients and broadcasts natively to OpenSpy.
 
 1. **Verify Inbound Ports:** Ensure UDP port `26001` is forwarded in your router settings. Refer to the [Server Port Forwarding Guide](https://reviveigi2.com/server-help) if needed.
-2. **Install BitPatch:** Ensure [BitPatch](https://github.com/Zaidi-45/BitPatch/releases/latest) is installed in your game directory to protect against memory overflow crashes, Luigi Auriemma exploit packets, and desync bugs[cite: 23].
+2. **Install BitPatch:** Ensure [BitPatch](https://github.com/Zaidi-45/BitPatch/releases/latest) is installed in your game directory to protect against memory overflow crashes, Luigi Auriemma exploit packets, and desync bugs.
 3. **Download Dedicated Server Files:** Download the official Innerloop server distribution preserved on Nexus Mods:
    * [Download IGI-2 Dedicated Server via Nexus Mods](https://www.nexusmods.com/igi2covertstrike/mods/2?tab=files&file_id=20)
 4. **Extract Files:** Extract the archive and copy the batch files directly into the same root folder containing `igi2.exe`.
 5. **Run the Server:** Double-click the dedicated server batch file. A black command prompt console will launch, confirming that the server process is running.
-6. **Verify Server Uplink:** Confirm your server is visible on the [Bitmasters Live Monitor](https://reviveigi2.com/) or verify your listing on [OpenSpy Server List](https://www.openspy.net/server-list/projectigi2r)[cite: 15, 23]. Players can connect in-game via `Multiplayer > Internet` or Direct IP[cite: 23].
+6. **Verify Server Uplink:** Confirm your server is visible on the [Bitmasters Live Monitor](https://reviveigi2.com/) or verify your listing on [OpenSpy Server List](https://www.openspy.net/server-list/projectigi2r). Players can connect in-game via `Multiplayer > Internet` or Direct IP.
 
 ---
 
@@ -120,6 +120,6 @@ lo idlemax 3000;                    // Maximum AFK time before kick (seconds).
 
 ## Community Resources & Tools
 * **Web Guide:** [IGI2 Server Setup Guide](https://reviveigi2.com/server-setup)
-* **Router Configuration:** [UDP Port Forwarding Tutorial](https://reviveigi2.com/server-help)[cite: 21]
-* **Server Administration Tools:** [Download Server Commander & Mautorun](https://reviveigi2.com/server-tools)[cite: 32]
-* **Custom Maps:** [Download Community Maps](https://reviveigi2.com/igi2-maps)[cite: 22]
+* **Router Configuration:** [UDP Port Forwarding Tutorial](https://reviveigi2.com/server-help)
+* **Server Administration Tools:** [Download Server Commander & Mautorun](https://reviveigi2.com/server-tools)
+* **Custom Maps:** [Download Community Maps](https://reviveigi2.com/igi2-maps)
