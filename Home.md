@@ -6,7 +6,7 @@ Welcome to the official Wiki for the IGI-2 BitPatch project. This repository con
 
 ### 🛠️ Server Administration
 *   **[Dedicated Server Setup](Dedicated-Server-Setup)**: Step-by-step guide to hosting a server via the OpenSpy master network.
-*   **[Port Forwarding & Networking](Port-Forwarding)**: Firewall configurations and required UDP/TCP port ranges.
+*   **[Port Forwarding & Networking](Port-Forwarding-&-Networking)**: Firewall configurations and required UDP/TCP port ranges.
 *   **[Server Commands & RCON](Server-Commands)**: Complete list of console commands and remote administration tools.
 
 ### 💻 Technical & Developer Notes
