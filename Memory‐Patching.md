@@ -45,7 +45,7 @@ For over two decades, public *I.G.I.-2* dedicated servers suffered from chronic 
 
 ## 3. Virtual Memory Scanning & QoL Fixes
 
-To maintain compatibility across modern GOG releases without hardcoding fragile offsets for minor assets, BitPatch utilizes a safe **Virtual Memory Region Scanner** (`VirtualQuery`):
+To maintain compatibility across both original retail CD binaries and modern GOG releases without hardcoding fragile offsets for minor assets, BitPatch utilizes a safe **Virtual Memory Region Scanner** (`VirtualQuery`):
 * Iterates strictly across committed, readable memory pages (`MEM_COMMIT`), automatically skipping guard pages (`PAGE_GUARD`) to prevent access violations.
 * Dynamically patches legacy asset references in RAM (such as restoring broken quick-radio voice command categories `radio/TAUNT` and `radio/REPLY` and fixing exit splash screen hangs on Windows 10/11).
 
