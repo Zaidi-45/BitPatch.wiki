@@ -52,7 +52,7 @@ To maintain compatibility across both original retail CD binaries and modern GOG
 ---
 
 ## Related Technical Documentation
-* **OpenSpy Routing Architecture:** [[OpenSpy-Architecture|OpenSpy Integration]]
-* **Dedicated Server Setup:** [[Dedicated-Server-Setup|Dedicated Server Setup]]
-* **Server Console & RCON Reference:** [[Server-Commands-&-RCON|Server Commands & RCON]]
+* **OpenSpy Routing Architecture:** [[OpenSpy Integration|OpenSpy-Architecture]]
+* **Dedicated Server Setup:** [[Dedicated Server Setup|Dedicated-Server-Setup]]
+* **Server Console & RCON Reference:** [[Server Commands & RCON|Server-Commands-&-RCON]]
 * **Official Portal & Downloads:** [reviveigi2.com](https://reviveigi2.com/)
