@@ -84,7 +84,7 @@ To confirm your ports are open to the public internet:
 3. Query port `26001`.
 
 > [!NOTE]
-> Online port checkers test via TCP by default, while IGI 2 uses UDP. A port will report as **Closed** or **Stealth** if your IGI 2 server executable is not actively running during the check. The most reliable verification is checking whether your host appears on the [Bitmasters Live Server Tracker](https://reviveigi2.com/).
+> Online port checkers test via TCP by default, while IGI 2 uses UDP. A port will report as **Closed** or **Stealth** if your IGI 2 server executable is not actively running during the check. The most reliable verification is checking whether your host appears on the [Openspy Server List](https://www.openspy.org/server-list/projectigi2r).
 
 ---
 
