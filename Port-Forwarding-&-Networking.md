@@ -96,8 +96,7 @@ To confirm your ports are open to the public internet:
 
 ---
 
-## Related Documentation & Links
-* **Step-by-Step Web Tutorial:** [IGI 2 Port Forwarding Guide on reviveigi2.com](https://reviveigi2.com/server-help)
-* **Dedicated Server Guide:** [[Dedicated-Server-Setup|Dedicated Server Setup]]
-* **Server Administration Tools:** [Download Server Tools](https://reviveigi2.com/server-tools)
-* **Live Community Server Tracker:** [reviveigi2.com](https://reviveigi2.com/)
+## Related Documentation
+- **Dedicated Server Guide:** [[Dedicated-Server-Setup|Dedicated Server Setup]]
+- **Server Administration:** [[Server-Commands-&-RCON|Server Commands & RCON]]
+- **Wiki Home:** [[Home|BitPatch Technical Documentation]]
