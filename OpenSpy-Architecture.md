@@ -52,7 +52,7 @@ To support modern NAT traversal, anti-cheat handshakes, and packet sanitization 
 ---
 
 ## Related Technical Documentation
-* **Memory Patching & Anti-Cheat:** [[Anti-Cheat & Memory Patching|Memory-Patching]]
-* **Dedicated Server Setup:** [[Dedicated Server Setup|Dedicated-Server-Setup]]
-* **Port Forwarding & NAT:** [[Port Forwarding & Networking|Port-Forwarding-&-Networking]]
-* **Live Server Monitor:** [reviveigi2.com](https://reviveigi2.com/)
+- **Memory Patching & Anti-Cheat:** [Anti-Cheat & Memory Patching](Memory-Patching)
+- **Dedicated Server Setup:** [Dedicated Server Setup](Dedicated-Server-Setup)
+- **Port Forwarding & NAT:** [Port Forwarding & Networking](Port-Forwarding-&-Networking)
+- **Live Server Monitor:** [OpenSpy Server List](https://www.openspy.net/server-list/projectigi2r)
