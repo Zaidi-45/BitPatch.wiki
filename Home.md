@@ -15,4 +15,4 @@ Welcome to the official Wiki for the IGI-2 BitPatch project. This repository con
 *   **[Modding & Asset Extraction](Modding-Guide)**: Documentation on QVM files, map logic, and custom game modes.
 
 ---
-*For general player support, please visit the [Bitmasters Website](https://reviveigi2.com) or join our [Discord](https://discord.gg/dvwcbGVeyV).*
+*For general player support or bug reports, please open a ticket in the [GitHub Issues tab](https://github.com/Zaidi-45/BitPatch/issues).*
