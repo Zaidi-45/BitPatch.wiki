@@ -157,8 +157,7 @@ lo netstats <0 | 1>             // Enables real-time network telemetry graphs an
 
 ---
 
-## Related Documentation & Administration Utilities
-* **Dedicated Server Guide:** [[Dedicated-Server-Setup|Dedicated Server Setup]]
-* **Port Forwarding Setup:** [[Port-Forwarding-&-Networking|Port Forwarding & Networking]]
-* **GUI Server Commander:** [Download Server Commander Dashboard](https://reviveigi2.com/server-tools)
-* **Live Community Server Tracker:** [reviveigi2.com](https://reviveigi2.com/)
+## Related Documentation
+- **Dedicated Server Guide:** [[Dedicated-Server-Setup|Dedicated Server Setup]]
+- **Port Forwarding Setup:** [[Port-Forwarding-&-Networking|Port Forwarding & Networking]]
+- **Wiki Home:** [[Home|BitPatch Technical Documentation]]
